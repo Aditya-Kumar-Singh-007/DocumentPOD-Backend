@@ -12,7 +12,7 @@ app.use(generalLimiter);
 app.use(express.json());
 
 app.get('/',(req,res)=>{
-    res.send('Hello this is backend');
+    res.sendFile(__dirname + '/views/index.html');
 })
 
 app.use('/api/auth',require('./routes/auth'))
