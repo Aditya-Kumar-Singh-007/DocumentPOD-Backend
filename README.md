@@ -267,7 +267,7 @@ category: "Document" (optional)
 
 ## 🌐 Live Demo
 
-**API Base URL**: `https://document-pod-backend.onrender.com`
+**API Base URL**: `https://documentpod-backend.onrender.com`
 
 **Test the API**:
 - Health Check: `GET /`
